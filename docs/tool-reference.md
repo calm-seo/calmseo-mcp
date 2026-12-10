@@ -163,7 +163,7 @@ Inputs:
 - `target`: domain such as `example.com`, or a full page URL
 - `include_subdomains`: default `true`
 
-Hosted cost: 5 credits.
+Hosted cost: 4 credits.
 
 ## `get_backlinks`
 
@@ -180,7 +180,7 @@ Inputs:
 - `limit`: 1 to 1,000, default `100`
 - `offset`: 0 to 20,000, default `0`
 
-Hosted cost: 5 credits for up to 100 rows, 15 for 101 to 1,000.
+Hosted cost: 4 credits for up to 100 rows, 10 for 101 to 1,000.
 
 ## `find_backlink_gaps`
 
@@ -194,7 +194,7 @@ Inputs:
 - `limit`: 1 to 1,000, default `100`
 - `offset`: default `0`
 
-Hosted cost: 5 credits for up to 100 rows, 15 for 101 to 1,000.
+Hosted cost: 4 credits for up to 100 rows, 10 for 101 to 1,000.
 
 Example prompt:
 

@@ -37,7 +37,7 @@ const backlinkLimitSchema = z
   .min(1)
   .max(1000)
   .default(100)
-  .describe("Rows to return. Up to 100 costs 5 credits, 101-1,000 costs 15 credits on the hosted server.");
+  .describe("Rows to return. Up to 100 costs 4 credits, 101-1,000 costs 10 credits on the hosted server.");
 
 export function createCalmSeoMockServer(): McpServer {
   const server = new McpServer({

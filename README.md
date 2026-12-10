@@ -123,7 +123,7 @@ The local mock server implements these public CalmSEO tool names:
 - `get_backlinks`: Backlinks pointing to a domain or page, with the linking URL, anchor text, dofollow status, linking site rank, first and last seen dates, and new or lost flags.
 - `find_backlink_gaps`: Sites that link to all of the given competitors but not to your domain, for finding link building prospects.
 
-The backlink tools are paid on the hosted server: `get_backlink_summary` costs 5 credits, and `get_backlinks` and `find_backlink_gaps` cost 5 credits for up to 100 rows or 15 for up to 1,000. Rank is a 0-100 backlink strength score, not Domain Rating or Domain Authority. See [Backlink MCP](https://calmseo.com/backlink-mcp) for details.
+The backlink tools are paid on the hosted server: `get_backlink_summary` costs 4 credits, and `get_backlinks` and `find_backlink_gaps` cost 4 credits for up to 100 rows or 10 for up to 1,000. Repeating the same lookup on the same account is free for up to 24 hours. Rank is a 0-100 backlink strength score, not Domain Rating or Domain Authority. See [Backlink MCP](https://calmseo.com/backlink-mcp) for details.
 
 The hosted CalmSEO MCP server also includes Google Search Console tools when your account has a connected property:
 
